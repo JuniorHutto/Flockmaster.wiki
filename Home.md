@@ -1,5 +1,5 @@
 # Welcome to the Flockmaster wiki!
-## Run to appliction
+## Deployment
 ### Local
 - Prerequisites: Node.js
 - Install dependencies: npm install
