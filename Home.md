@@ -9,5 +9,5 @@
 - Prerequisites: Docker
 - download flockmaster and unzip
 - inside to flockmaster
-- `docker compose up`  from docker.compose.yml
+- <pre>docker compose up</pre> from docker.compose.yml
 
